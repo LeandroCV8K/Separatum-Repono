@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\AndroidStudioProjects\\\\projeto01\\\\app\\\\src\\\\main\\\\java\\\\com\\\\cow\\\\projeto01\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\AndroidStudioProjects\\\\projeto01\\\\app\\\\src\\\\main\\\\res\\\\layout\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\AndroidStudioProjects\\\\projeto01\\\\app\\\\src\\\\main\\\\res\\\\menu\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\AndroidStudioProjects\\\\projeto01\\\\app\\\\src\\\\main\\\\res\\\\xml\")",
+      "Bash(git config:*)"
+    ]
+  }
+}
