@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">projeto01</string>
+    <string name="settings">Configurações</string>
+    <string name="add">Adicionar</string>
+    <string name="create_folder">Criar pasta</string>
+    <string name="compress">Compactação</string>
+    <string name="open_file">Abrir arquivo</string>
+</resources>
